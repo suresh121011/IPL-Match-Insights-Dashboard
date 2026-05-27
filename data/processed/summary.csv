@@ -1,0 +1,43 @@
+metric,value
+toss_winner_win_pct,50.4
+toss_winner_lose_pct,49.6
+matches_analyzed,353
+toss_delta_from_coinflip_pp,0.4
+avg_runs_winning_powerplay,55.2
+avg_runs_losing_powerplay,49.2
+innings_count_winning_powerplay,347
+innings_count_losing_powerplay,356
+gap_powerplay,6.0
+avg_runs_winning_middle,78.8
+avg_runs_losing_middle,71.0
+innings_count_winning_middle,347
+innings_count_losing_middle,355
+gap_middle,7.8
+avg_runs_winning_death,49.2
+avg_runs_losing_death,45.4
+innings_count_winning_death,328
+innings_count_losing_death,349
+gap_death,3.8
+decisive_phase,Middle
+decisive_gap_runs,7.8
+decisive_ratio_vs_toss,19.5
+top_batter_1,Shubman Gill
+top_batter_1_runs,2927
+top_batter_2,V Kohli
+top_batter_2_runs,2783
+top_batter_3,KL Rahul
+top_batter_3_runs,2582
+top_batter_4,F du Plessis
+top_batter_4_runs,2471
+top_batter_5,JC Buttler
+top_batter_5_runs,2406
+top_bowler_1,HV Patel
+top_bowler_1_wickets,105
+top_bowler_2,YS Chahal
+top_bowler_2_wickets,100
+top_bowler_3,Arshdeep Singh
+top_bowler_3_wickets,85
+top_bowler_4,Rashid Khan
+top_bowler_4_wickets,83
+top_bowler_5,CV Varun
+top_bowler_5_wickets,82
